@@ -1,6 +1,6 @@
 # 💫 About Me:
-# ¿ Cyberdelincuente ?
-# Leaks : https://leaks-364.lovable.app/
+# ¿ CiberT3rr0r1st4 ?
+# Leaks : https://r364.13-184-196-208.sslip.io/
 
 
 ## 🌐 Socials:
